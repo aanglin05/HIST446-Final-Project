@@ -229,15 +229,15 @@ Answer the questions below and take notes of what you find. They are findings ab
 
 1.  Some ads have two or more events. An event is one escape. Why might one ad have several? Hint: The project relies on crowd sourcing, and anyone can markup the advertisements so it becomes a row in the database. Think about what happens when the same escape event is entered or marked up twice.
 
-> 
+> One might have several because multiple volunteers might examine the same advertisement. Also a single ad might be associated with more than one record.
 
 2.  Every runaway record has its **own** `enslaved_person_id`: the relationship is one-to-one. So if the same woman was advertised in 1824 and again in 1826, FOTM holds two "people." What does that mean for counting people, or following one person's attempts to escape?
 
-> 
+> The one to one relationship between runaway records and enslaved people can record limitations across different ads.If the same person came across more than once the database could represent that person as different individuals.
 
 3.  Most ads have no events. What does that tell you about the completeness of the database and Freedom on the Move as a project?
 
-> 
+> What this shows is that it is not complete essentially show null values. Because the database relies on contributions, the lack of volunteers should not automatically be shown as evidence of the historical absence.
 
 ::: callout-note
 Two more things you should know about the data
@@ -470,12 +470,12 @@ markup_sets %>%
 
 You can use the `advertisement_id` to pull up the ad in the database. In your browser, type:
 
-database.freedomonthemove.org/advertisements/\[advertisement_id here\]
+database.freedomonthemove.org/advertisements/\[00525ddf-b908-4eb2-80d2-a0a6122d1581\]
 :::
 
 What kinds of disagreement do you see: a missing term, a different word for the same thing, or a real difference in judgment? If volunteers disagree this often on ads they both read, what does that tell you about `racial_description` as a variable? This is a way to measure Jessica Marie Johnson's "markup bodies" argument. In your final project, you might want to discuss this in more detail while connecting it back to Johnson's article.
 
-> 
+>  With evaluating this you can see a lot of real difference in judgement and inconsistencies. The racial_description should not only just be a variable represented as a individual's racial identity. This connects to markup bodies as for the transformation of hiostorical documents into structured data, allowing for another layer of interpretation that can influence research.
 
 ## 7. Search for "passing"
 
@@ -759,7 +759,7 @@ keyword_in_context(unique_ads %>% filter(any_passing), "\\bwhite\\b") %>% pull(c
 
  From reading the word "white" in context, can you find a common pattern of usage?
  
- > 
+ > The common pattern seems to be those who are seeking to help enslaved people in my eyes.
 
 ## 9. Compare the states: test Marshall and Cutter
 
@@ -950,4 +950,4 @@ The `+ 0.1` keeps the ratio from dividing by zero when a word never appears in t
 
 Some of these words are just your search terms ("pass," "free," "papers"), so of course they're over-represented. Ignore those. Names and places ("Aiken," "Ruben") usually mean one ad reprinted several times that the fingerprint didn't catch, so treat those carefully. Which words point to how people passed: clothing, work, travel, literacy? Could any of them become a new field, a variable FOTM doesn't have? Write down two or three ideas.
 
-> 
+> WHat I see that captures my eyes is tallahasee, workman, and stands. I would say these are all key words because it shows places, and values. I think this is something that could be a new field workman and stands is almost like a character or moral stand. WHich in this case made the enslavers possibly feel threatened or angry at this aspect, so these key words caught my eye.
